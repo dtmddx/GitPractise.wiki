@@ -1,0 +1,2 @@
+Welcome to the GitPractise wiki!
+主要是用于git的学习
